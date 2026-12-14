@@ -356,7 +356,7 @@
 <rect x="714" y="86" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2026-12-04</title></rect>
 <rect x="714" y="100" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2026-12-05</title></rect>
 <rect x="714" y="114" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2026-12-06</title></rect>
-<rect x="728" y="114" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2025-12-14</title></rect>
+<text x="728" y="27" font-size="9">Dec</text>
 <rect x="728" y="30" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2026-12-07</title></rect>
 <rect x="728" y="44" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2026-12-08</title></rect>
 <rect x="728" y="58" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2026-12-09</title></rect>
@@ -371,6 +371,7 @@
 <rect x="742" y="86" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2025-12-19</title></rect>
 <rect x="742" y="100" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2025-12-20</title></rect>
 <rect x="742" y="114" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2025-12-21</title></rect>
+<rect x="742" y="30" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2026-12-14</title></rect>
 <rect x="756" y="30" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2025-12-22</title></rect>
 <rect x="756" y="44" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2025-12-23</title></rect>
 <rect x="756" y="58" width="11" height="11" rx="2" fill="#161b22"><title>0 contributions on 2025-12-24</title></rect>
